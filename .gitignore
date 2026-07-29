@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# OS junk
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated knowledge graph (rebuild with /graphify)
+graphify-out/
+
+# Fine-tuned DistilBERT weights: too large for GitHub (255MB) and the app
+# auto-falls back to the off-the-shelf SST-2 model when this folder is absent.
+# Regenerate locally with scripts/finetune_sentiment.py.
+models/nexahr_sentiment_model/
+
+# Editor state (settings.json is intentionally tracked)
+.vscode/*
+!.vscode/settings.json

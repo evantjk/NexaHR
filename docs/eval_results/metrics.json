@@ -1,0 +1,142 @@
+{
+  "rf": {
+    "n_test": 40,
+    "accuracy": 90.0,
+    "precision": 81.8,
+    "recall": 81.8,
+    "f1": 81.8,
+    "auc": 0.939,
+    "cm": [
+      [
+        27,
+        2
+      ],
+      [
+        2,
+        9
+      ]
+    ],
+    "cv_acc_mean": 84.0,
+    "cv_acc_std": 4.6,
+    "cv_f1_mean": 72.3,
+    "cv_f1_std": 11.5,
+    "top_features": [
+      [
+        "Screening_Stress_Level",
+        21.4
+      ],
+      [
+        "Screening_Work_Life_Balance",
+        16.5
+      ],
+      [
+        "Screening_Anxiety_Frequency",
+        14.3
+      ],
+      [
+        "Age",
+        8.9
+      ],
+      [
+        "Years_at_Company",
+        7.3
+      ],
+      [
+        "Work_Hours_Per_Week",
+        6.9
+      ],
+      [
+        "Screening_Sleep_Quality",
+        6.8
+      ],
+      [
+        "Screening_Overwhelmed_Frequency",
+        4.6
+      ]
+    ]
+  },
+  "sent": {
+    "n_test": 54,
+    "baseline": {
+      "acc": 94.4,
+      "f1": 94.3,
+      "prec": 96.2,
+      "rec": 92.6
+    },
+    "finetuned": {
+      "acc": 88.9,
+      "f1": 87.5,
+      "prec": 100.0,
+      "rec": 77.8
+    },
+    "cm_finetuned": [
+      [
+        27,
+        0
+      ],
+      [
+        6,
+        21
+      ]
+    ]
+  },
+  "fusion": {
+    "n_test": 40,
+    "accuracy": 95.0,
+    "precision": 100.0,
+    "recall": 81.8,
+    "f1": 90.0,
+    "auc": 1.0,
+    "cm": [
+      [
+        29,
+        0
+      ],
+      [
+        2,
+        9
+      ]
+    ],
+    "sweep": {
+      "critical_60": {
+        "threshold": 60,
+        "accuracy": 95.0,
+        "precision": 100.0,
+        "recall": 81.8,
+        "f1": 90.0
+      },
+      "warning_40": {
+        "threshold": 40,
+        "accuracy": 100.0,
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0
+      },
+      "mid_50": {
+        "threshold": 50,
+        "accuracy": 100.0,
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0
+      }
+    }
+  },
+  "osmi": {
+    "n": 1259,
+    "n_comments": 163,
+    "avg_risk": 42.5,
+    "status_counts": {
+      "Critical": 168,
+      "Warning": 613,
+      "Stable": 478
+    },
+    "neg_sentiment": 91,
+    "treatment_balance": {
+      "Yes": 637,
+      "No": 622
+    },
+    "auc_vs_treatment": 0.625,
+    "mean_risk_treatment_yes": 45.5,
+    "mean_risk_treatment_no": 39.3
+  }
+}
