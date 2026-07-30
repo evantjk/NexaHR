@@ -1,8 +1,8 @@
 # NexaHR — AI-Powered Workforce Mental-Health Dashboard
 
-NexaHR is a Streamlit dashboard that helps HR teams identify and act on employee
-mental-health risk. It combines a **Random Forest** tabular risk model with a
-**fine-tuned DistilBERT** sentiment model (polarity-conditional fusion), an
+NexaHR is a Streamlit dashboard that empowers HR teams to identify and take action
+on mental-health risk employees. It combines a **Random Forest** tabular risk model
+with a **fine-tuned DistilBERT** sentiment model (polarity-conditional fusion), an
 explainable risk-driver breakdown, a data-aware **AI Co-Pilot** (Gemini 2.5 Flash
 via LangChain), and one-click **PDF reporting**.
 
@@ -57,8 +57,11 @@ python3 scripts/finetune_sentiment.py   # -> models/nexahr_sentiment_model/
 NexaHR/
 ├── chat_app.py            # Main Streamlit application (entry point)
 ├── firebase_auth.py       # Firebase email/password authentication
+├── requirements.txt       # Pinned Python dependencies
 ├── README.md
-├── .env                   # Secrets (Firebase + Gemini keys) — not committed
+├── .env.example           # Template for secrets — copy to .env and fill in
+├── .env                   # Your real Firebase + Gemini keys — not committed
+├── .gitignore
 ├── .streamlit/            # Streamlit theme/config
 │
 ├── data/                  # Datasets
@@ -80,17 +83,15 @@ NexaHR/
 │   ├── prepare_real_data.py       # Maps OSMI survey -> NexaHR schema
 │   ├── patch_data.py              # Data-fix utility for DataDemo.csv
 │   ├── eval_chapter4.py           # Full evaluation suite (metrics + figures -> docs/eval_results)
+│   ├── osmi_benchmark.py          # In-distribution OSMI classifier comparison
 │   ├── generate_dataset_record.py # Generates the Dataset Build Record doc
 │   └── generate_docs.py           # Generates the technical documentation doc
 │
-├── demo/                  # Static splash-page demo (served via GitHub Pages)
+├── AnimationDemo/         # Standalone splash-page animation demo
 │   └── futuristic_splash.html
 │
-└── docs/                  # Generated reports, figures, documentation
-    ├── eval_results/              # Metrics JSON + evaluation figures (PNG)
-    ├── NexaHR_Documentation.docx
-    ├── Dataset_Build_Record.docx
-    └── RealWorld_Data_Validation.docx
+└── docs/                  # Generated figures and metrics
+    └── eval_results/              # Metrics JSON + evaluation figures (PNG)
 ```
 
 ## Reproducing the models
